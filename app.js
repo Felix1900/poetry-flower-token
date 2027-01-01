@@ -233,7 +233,7 @@ function renderPoetry(list, ch) {
         
         const poetryMeta = document.createElement('div');
         poetryMeta.className = 'poetry-meta';
-        poetryMeta.textContent = `—— ${item.author} 《${item.work}》`;
+        poetryMeta.textContent = `—— ${item.author} ${item.work}`;
         
         poetryDiv.appendChild(poetryText);
         poetryDiv.appendChild(poetryMeta);
